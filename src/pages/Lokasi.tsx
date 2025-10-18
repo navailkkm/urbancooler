@@ -34,7 +34,7 @@ const historicalData: { [key: string]: SensorData } = {
   },
 };
 
-const ThingspeakMonitor = ({ channelId, apiKey }: { channelId: string; apiKey: string }) => {
+const ThingspeakMonitor = ({ 3105757, apiKey }: { channelId: string; apiKey: string }) => {
   const [liveData, setLiveData] = useState<SensorData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
