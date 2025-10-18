@@ -85,7 +85,7 @@ const ThingspeakMonitor = ({ channelId, apiKey }: { channelId: string; apiKey: s
 
   if (error) {
     return (
-      <Alert variant="destructive" className="shadow-md"> {/* Added shadow-md */}
+      <Alert variant="destructive">
         <Terminal className="h-4 w-4" />
         <AlertTitle>Ralat!</AlertTitle>
         <AlertDescription>{error}</AlertDescription>
@@ -99,28 +99,28 @@ const ThingspeakMonitor = ({ channelId, apiKey }: { channelId: string; apiKey: s
 
   return (
     <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-      <Card className="bg-primary/10 border-primary/20 shadow-sm"> {/* Updated colors and added shadow */}
+      <Card className="bg-green-50 border-green-200">
         <CardHeader>
-          <CardTitle className="text-primary">Metana</CardTitle>
+          <CardTitle className="text-green-700">Metana</CardTitle>
         </CardHeader>
         <CardContent>
-          <p className="text-3xl font-bold text-primary">{liveData.methane} ppm</p>
+          <p className="text-3xl font-bold text-green-800">{liveData.methane} ppm</p>
         </CardContent>
       </Card>
-      <Card className="bg-accent/10 border-accent/20 shadow-sm"> {/* Updated colors and added shadow */}
+      <Card className="bg-blue-50 border-blue-200">
         <CardHeader>
-          <CardTitle className="text-accent">Suhu</CardTitle>
+          <CardTitle className="text-blue-700">Suhu</CardTitle>
         </CardHeader>
         <CardContent>
-          <p className="text-3xl font-bold text-accent">{liveData.temperature}°C</p>
+          <p className="text-3xl font-bold text-blue-800">{liveData.temperature}°C</p>
         </CardContent>
       </Card>
-      <Card className="bg-secondary/10 border-secondary/20 shadow-sm"> {/* Updated colors and added shadow */}
+      <Card className="bg-purple-50 border-purple-200">
         <CardHeader>
-          <CardTitle className="text-secondary-foreground">Kelembapan</CardTitle>
+          <CardTitle className="text-purple-700">Kelembapan</CardTitle>
         </CardHeader>
         <CardContent>
-          <p className="text-3xl font-bold text-secondary-foreground">{liveData.humidity}%</p>
+          <p className="text-3xl font-bold text-purple-800">{liveData.humidity}%</p>
         </CardContent>
       </Card>
       <p className="col-span-full text-sm text-muted-foreground mt-2">
@@ -141,7 +141,7 @@ const Lokasi = () => {
         Berikut adalah data pemantauan metana, suhu, dan kelembapan dari empat lokasi terpilih di Selangor.
       </p>
 
-      <Card className="shadow-lg"> {/* Added shadow-lg */}
+      <Card>
         <CardHeader>
           <CardTitle>Logi Kumbahan Hospital Sungai Buloh</CardTitle>
           <CardDescription>Data Langsung dari Thingspeak</CardDescription>
@@ -155,35 +155,35 @@ const Lokasi = () => {
       </Card>
 
       {Object.entries(historicalData).map(([locationName, data]) => (
-        <Card key={locationName} className="shadow-lg"> {/* Added shadow-lg */}
+        <Card key={locationName}>
           <CardHeader>
             <CardTitle>{locationName}</CardTitle>
             <CardDescription>Data Sejarah (Dikemaskini pada: {data.timestamp})</CardDescription>
           </CardHeader>
           <CardContent>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              <Card className="bg-secondary/10 border-secondary/20 shadow-sm"> {/* Updated colors and added shadow */}
+              <Card className="bg-gray-50 border-gray-200">
                 <CardHeader>
-                  <CardTitle className="text-secondary-foreground">Metana</CardTitle>
+                  <CardTitle className="text-gray-700">Metana</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-3xl font-bold text-secondary-foreground">{data.methane} ppm</p>
+                  <p className="text-3xl font-bold text-gray-800">{data.methane} ppm</p>
                 </CardContent>
               </Card>
-              <Card className="bg-secondary/10 border-secondary/20 shadow-sm"> {/* Updated colors and added shadow */}
+              <Card className="bg-gray-50 border-gray-200">
                 <CardHeader>
-                  <CardTitle className="text-secondary-foreground">Suhu</CardTitle>
+                  <CardTitle className="text-gray-700">Suhu</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-3xl font-bold text-secondary-foreground">{data.temperature}°C</p>
+                  <p className="text-3xl font-bold text-gray-800">{data.temperature}°C</p>
                 </CardContent>
               </Card>
-              <Card className="bg-secondary/10 border-secondary/20 shadow-sm"> {/* Updated colors and added shadow */}
+              <Card className="bg-gray-50 border-gray-200">
                 <CardHeader>
-                  <CardTitle className="text-secondary-foreground">Kelembapan</CardTitle>
+                  <CardTitle className="text-gray-700">Kelembapan</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-3xl font-bold text-secondary-foreground">{data.humidity}%</p>
+                  <p className="text-3xl font-bold text-gray-800">{data.humidity}%</p>
                 </CardContent>
               </Card>
             </div>

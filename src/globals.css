@@ -4,84 +4,82 @@
 
 @layer base {
   :root {
-    --background: 210 20% 98%; /* Very light blue-gray for a subtle colored base */
-    --foreground: 220 10% 15%; /* Deep Charcoal for strong text contrast */
+    --background: 0 0% 100%; /* White */
+    --foreground: 220 10% 15%; /* Deep Charcoal - Very dark for strong contrast */
 
-    --card: 0 0% 100%; /* Cards remain white to pop against the background */
+    --card: 0 0% 100%;
     --card-foreground: 220 10% 15%;
 
     --popover: 0 0% 100%;
     --popover-foreground: 220 10% 15%;
 
-    --primary: 210 95% 55%; /* Vibrant Blue */
+    --primary: 210 95% 55%; /* Brighter, more saturated Vibrant Blue */
     --primary-foreground: 0 0% 100%; /* White */
 
-    --secondary: 210 40% 90%; /* A more noticeable light blue for secondary elements/tabs */
-    --secondary-foreground: 220 10% 15%;
+    --secondary: 210 20% 95%; /* Light Blue-Gray */
+    --secondary-foreground: 220 10% 15%; /* Match new foreground */
 
-    --muted: 210 30% 92%; /* Slightly darker muted blue-gray for subtle elements */
+    --muted: 210 20% 95%;
     --muted-foreground: 210 5% 35%; /* Darker muted gray for secondary text */
 
-    --accent: 150 75% 50%; /* Fresh Green */
+    --accent: 150 75% 50%; /* Brighter, more saturated Fresh Green */
     --accent-foreground: 0 0% 100%; /* White */
 
     --destructive: 0 80% 50%; /* Red */
     --destructive-foreground: 0 0% 100%; /* White */
 
-    --border: 210 15% 85%; /* Slightly darker border for definition */
+    --border: 210 15% 90%; /* Light Gray */
     --input: 210 15% 90%;
     --ring: 210 95% 55%; /* Primary Blue */
 
     --radius: 0.5rem;
 
-    --sidebar-background: 210 20% 98%; /* Matches main background for consistency */
-    --sidebar-foreground: 220 10% 15%;
+    --sidebar-background: 210 20% 98%; /* Very light blue-gray */
+    --sidebar-foreground: 220 10% 15%; /* Match new foreground */
     --sidebar-primary: 210 95% 55%;
     --sidebar-primary-foreground: 0 0% 100%;
     --sidebar-accent: 210 20% 90%;
-    --sidebar-accent-foreground: 220 10% 15%;
-    --sidebar-border: 210 15% 85%;
+    --sidebar-accent-foreground: 220 10% 15%; /* Match new foreground */
+    --sidebar-border: 210 15% 90%;
     --sidebar-ring: 210 95% 55%;
   }
 
   .dark {
-    --background: 220 15% 15%; /* Darker blue-gray for a rich dark mode base */
-    --foreground: 210 30% 90%; /* Soft Light Gray for text */
+    --background: 220 10% 10%; /* Dark Gray */
+    --foreground: 210 30% 90%; /* Soft Light Gray - for crisp text in dark mode */
 
-    --card: 220 15% 18%; /* Slightly lighter than background for card contrast */
+    --card: 220 10% 10%;
     --card-foreground: 210 30% 90%;
 
-    --popover: 220 15% 15%;
+    --popover: 220 10% 10%;
     --popover-foreground: 210 30% 90%;
 
-    --primary: 210 95% 70%; /* Lighter Vibrant Blue */
+    --primary: 210 95% 70%; /* Lighter, more vibrant Blue for dark mode */
     --primary-foreground: 220 10% 10%; /* Dark Gray */
 
-    --secondary: 220 25% 25%; /* More distinct dark blue-gray for secondary elements/tabs */
-    --secondary-foreground: 210 30% 90%;
+    --secondary: 220 15% 20%; /* Darker Gray-Blue */
+    --secondary-foreground: 210 30% 90%; /* Match new foreground */
 
-    --muted: 220 20% 22%;
+    --muted: 220 15% 20%;
     --muted-foreground: 210 10% 60%; /* Darker muted gray for dark mode */
 
-    --accent: 150 75% 60%; /* Lighter Fresh Green */
-    --accent-foreground: 220 10% 10%;
+    --accent: 150 75% 60%; /* Lighter, more vibrant Fresh Green for dark mode */
+    --accent-foreground: 220 10% 10%; /* Dark Gray */
 
     --destructive: 0 70% 40%; /* Darker Red */
-    --destructive-foreground: 210 40% 98%;
+    --destructive-foreground: 210 40% 98%; /* Off-white */
 
-    --border: 220 15% 25%;
+    --border: 220 15% 20%;
     --input: 220 15% 20%;
     --ring: 210 95% 70%; /* Primary Blue */
 
-    --radius: 0.5rem;
-
-    --sidebar-background: 220 15% 15%; /* Matches main background for consistency */
-    --sidebar-foreground: 210 30% 90%;
+    --sidebar-background: 220 15% 15%; /* Darker blue-gray */
+    --sidebar-foreground: 210 30% 90%; /* Match new foreground */
     --sidebar-primary: 210 95% 70%;
     --sidebar-primary-foreground: 220 10% 10%;
     --sidebar-accent: 220 15% 25%;
-    --sidebar-accent-foreground: 210 30% 90%;
-    --sidebar-border: 220 15% 25%;
+    --sidebar-accent-foreground: 210 30% 90%; /* Match new foreground */
+    --sidebar-border: 220 15% 20%;
     --sidebar-ring: 210 95% 70%;
   }
 }
