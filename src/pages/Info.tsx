@@ -14,6 +14,11 @@ const Info = () => {
           <CardTitle className="text-xl font-semibold">Misi Kami</CardTitle>
         </CardHeader>
         <CardContent className="text-muted-foreground">
+          <img
+            src="/team-photo.jpg"
+            alt="Our Team"
+            className="w-full h-auto rounded-lg mb-4 object-cover"
+          />
           <p>
             Menyediakan data pemantauan alam sekitar masa nyata yang telus kepada orang awam, memastikan kesedaran komuniti dan menggalakkan tanggungjawab alam sekitar merentasi tapak utama di Malaysia. Kami percaya pada kuasa data untuk mendorong perubahan positif.
           </p>
