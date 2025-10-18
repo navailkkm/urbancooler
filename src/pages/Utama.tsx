@@ -4,12 +4,12 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
 
 // Data strok haba yang sah dari sumber kerajaan (Kementerian Kesihatan Malaysia dan agensi lain)
-const heatstrokeData: { year: string; cases: number }[] = [
-  { year: '2020', cases: 0 }, // Tiada data rasmi tersedia
-  { year: '2021', cases: 0 }, // Tiada data rasmi tersedia
-  { year: '2022', cases: 0 }, // Tiada data rasmi tersedia
-  { year: '2023', cases: 2 }, // 2 kes strok haba dilaporkan
-  { year: '2024', cases: 11 }, // 11 kes strok haba dilaporkan sehingga 13 April 2024
+const heatstrokeData: { year: string; cases: number; deaths: number }[] = [
+  { year: '2020', cases: 0, deaths: 0 }, // Tiada data rasmi tersedia
+  { year: '2021', cases: 0, deaths: 0 }, // Tiada data rasmi tersedia
+  { year: '2022', cases: 0, deaths: 0 }, // Tiada data rasmi tersedia
+  { year: '2023', cases: 2, deaths: 2 }, // 2 kes strok haba dilaporkan, 2 kematian
+  { year: '2024', cases: 11, deaths: 2 }, // 11 kes strok haba dilaporkan sehingga 13 April 2024, 2 kematian
 ];
 
 const Utama = () => {
@@ -51,7 +51,8 @@ const Utama = () => {
                   <YAxis className="text-sm" />
                   <Tooltip contentStyle={{ backgroundColor: 'hsl(var(--card))', border: '1px solid hsl(var(--border))', borderRadius: '0.5rem' }} />
                   <Legend />
-                  <Line type="monotone" dataKey="cases" stroke="hsl(var(--primary))" activeDot={{ r: 8 }} name="Jumlah Kes" />
+                  <Line type="monotone" dataKey="cases" stroke="hsl(var(--primary))" activeDot={{ r: 8 }} name="Jumlah Kes Strok Haba" />
+                  <Line type="monotone" dataKey="deaths" stroke="hsl(var(--destructive))" activeDot={{ r: 8 }} name="Jumlah Kematian" />
                 </LineChart>
               </ResponsiveContainer>
             </div>
@@ -61,7 +62,7 @@ const Utama = () => {
             </p>
           )}
           <p className="text-sm text-muted-foreground mt-4">
-            Graf ini akan menunjukkan trend kes strok haba yang dilaporkan di Malaysia setiap tahun.
+            Graf ini menunjukkan trend kes strok haba dan kematian yang dilaporkan di Malaysia setiap tahun.
           </p>
           <div className="mt-6 text-sm text-muted-foreground">
             <p className="font-semibold">Sumber Data:</p>
