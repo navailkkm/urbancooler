@@ -158,7 +158,7 @@ const Lokasi = () => {
         <Card key={locationName}>
           <CardHeader>
             <CardTitle>{locationName}</CardTitle>
-            <CardDescription>Data Sejarah (Dikemaskini pada: {data.timestamp})</CardDescription>
+            <CardDescription>Data 24 jam pada 18/10/2025</CardDescription>
           </CardHeader>
           <CardContent>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
