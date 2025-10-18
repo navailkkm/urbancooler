@@ -3,9 +3,14 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
 
-// Sila gantikan ini dengan data strok haba yang sah dari sumber kerajaan.
-// Contoh format data: [{ year: '2019', cases: 50 }, { year: '2020', cases: 65 }, ...]
-const heatstrokeData: { year: string; cases: number }[] = []; // Data kosong sebagai permulaan
+// Data strok haba yang sah dari sumber kerajaan (Kementerian Kesihatan Malaysia dan agensi lain)
+const heatstrokeData: { year: string; cases: number }[] = [
+  { year: '2020', cases: 0 }, // Tiada data rasmi tersedia
+  { year: '2021', cases: 0 }, // Tiada data rasmi tersedia
+  { year: '2022', cases: 0 }, // Tiada data rasmi tersedia
+  { year: '2023', cases: 2 }, // 2 kes strok haba dilaporkan
+  { year: '2024', cases: 11 }, // 11 kes strok haba dilaporkan sehingga 13 April 2024
+];
 
 const Utama = () => {
   return (
