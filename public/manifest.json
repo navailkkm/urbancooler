@@ -1,0 +1,21 @@
+{
+  "name": "Dari Metana Ke Strok Haba",
+  "short_name": "Metana Haba",
+  "description": "Jejaki tahap metana, suhu, dan kelembapan dari alat pengesanan persekitaran di Selangor.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a2a50",
+  "theme_color": "#1a2a50",
+  "icons": [
+    {
+      "src": "/urban-coolers-logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "/urban-coolers-logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
