@@ -9,7 +9,7 @@ const Info = () => {
       <h2 className="text-2xl font-bold text-primary">Info Pemantauan Metana</h2>
       <p className="text-muted-foreground">Memahami inisiatif pemantauan alam sekitar kami.</p>
 
-      <Card>
+      <Card className="shadow-lg"> {/* Added shadow-lg */}
         <CardHeader>
           <CardTitle className="text-xl font-semibold">Misi Kami</CardTitle>
         </CardHeader>
@@ -20,7 +20,7 @@ const Info = () => {
         </CardContent>
       </Card>
 
-      <Card>
+      <Card className="shadow-lg"> {/* Added shadow-lg */}
         <CardHeader>
           <CardTitle className="text-xl font-semibold">Mengapa Pemantauan Metana?</CardTitle>
         </CardHeader>
@@ -35,13 +35,13 @@ const Info = () => {
         </CardContent>
       </Card>
 
-      <Card>
+      <Card className="shadow-lg"> {/* Added shadow-lg */}
         <CardHeader>
           <CardTitle className="text-xl font-semibold">Teknologi Kami</CardTitle>
         </CardHeader>
         <CardContent className="space-y-6">
           <div className="flex items-start space-x-4">
-            <Lightbulb className="h-8 w-8 text-accent-foreground mt-1" />
+            <Lightbulb className="h-8 w-8 text-primary mt-1" /> {/* Updated icon color */}
             <div>
               <h3 className="font-medium text-lg">Sensor MQ4</h3>
               <p className="text-muted-foreground">Pengesanan metana sensitiviti tinggi</p>
@@ -50,7 +50,7 @@ const Info = () => {
           </div>
 
           <div className="flex items-start space-x-4">
-            <Cloud className="h-8 w-8 text-accent-foreground mt-1" />
+            <Cloud className="h-8 w-8 text-accent mt-1" /> {/* Updated icon color */}
             <div>
               <h3 className="font-medium text-lg">Sensor DHT11</h3>
               <p className="text-muted-foreground">Pengesanan Suhu dan Kelembapan keadaan persekitaran yang tepat</p>
@@ -59,7 +59,7 @@ const Info = () => {
           </div>
 
           <div className="flex items-start space-x-4">
-            <Cpu className="h-8 w-8 text-accent-foreground mt-1" />
+            <Cpu className="h-8 w-8 text-secondary-foreground mt-1" /> {/* Updated icon color */}
             <div>
               <h3 className="font-medium text-lg">Mikropengawal ESP32</h3>
               <p className="text-muted-foreground">

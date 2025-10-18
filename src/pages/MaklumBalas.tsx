@@ -7,7 +7,7 @@ import { ExternalLink } from "lucide-react";
 const MaklumBalas = () => {
   return (
     <div className="flex flex-col items-center justify-center p-4 min-h-[400px]">
-      <Card className="w-full max-w-md text-center">
+      <Card className="w-full max-w-md text-center shadow-lg"> {/* Added shadow-lg */}
         <CardHeader>
           <CardTitle className="text-2xl font-semibold">Hantar Maklum Balas atau Aduan</CardTitle>
         </CardHeader>
@@ -15,7 +15,7 @@ const MaklumBalas = () => {
           <p className="text-muted-foreground">
             Jika anda mempunyai sebarang maklum balas, pertanyaan, atau ingin membuat aduan berkaitan isu alam sekitar, sila gunakan pautan di bawah untuk melawat laman web rasmi Jabatan Alam Sekitar (JAS).
           </p>
-          <Button asChild className="w-full">
+          <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-lg shadow-md transition-all"> {/* Updated button styling */}
             <a
               href="https://www.doe.gov.my/epenyertaan-aduan/"
               target="_blank"

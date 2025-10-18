@@ -15,7 +15,7 @@ const heatstrokeData: { year: string; cases: number }[] = [
 const Utama = () => {
   return (
     <div className="space-y-8 p-4">
-      <Card>
+      <Card className="shadow-lg"> {/* Added shadow-lg */}
         <CardHeader>
           <CardTitle className="text-2xl font-semibold">Strok Haba dan Metana</CardTitle>
         </CardHeader>
@@ -29,7 +29,7 @@ const Utama = () => {
         </CardContent>
       </Card>
 
-      <Card>
+      <Card className="shadow-lg"> {/* Added shadow-lg */}
         <CardHeader>
           <CardTitle className="text-2xl font-semibold">Kes Strok Haba Tahunan di Malaysia</CardTitle>
         </CardHeader>
