@@ -4,83 +4,83 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%; /* White */
-    --foreground: 220 15% 10%; /* Even deeper charcoal for strong contrast */
+    --background: 210 10% 95%; /* Light blue-gray for natural theme */
+    --foreground: 210 30% 15%; /* Dark blue-gray for strong contrast */
 
-    --card: 0 0% 100%;
-    --card-foreground: 220 15% 10%;
+    --card: 0 0% 100%; /* White card background */
+    --card-foreground: 210 30% 15%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 220 15% 10%;
+    --popover-foreground: 210 30% 15%;
 
-    --primary: 210 100% 60%; /* More vibrant and brighter blue */
+    --primary: 210 95% 55%; /* Vibrant Blue */
     --primary-foreground: 0 0% 100%; /* White */
 
-    --secondary: 210 30% 90%; /* Slightly more distinct light blue-gray */
-    --secondary-foreground: 220 15% 20%; /* Darker secondary text for contrast */
+    --secondary: 210 20% 95%; /* Light Blue-Gray */
+    --secondary-foreground: 210 30% 15%;
 
-    --muted: 210 30% 90%;
-    --muted-foreground: 210 10% 45%; /* Medium gray-blue for muted text */
+    --muted: 210 20% 95%;
+    --muted-foreground: 210 5% 35%; /* Darker muted gray */
 
-    --accent: 150 80% 55%; /* More vibrant and brighter fresh green */
+    --accent: 150 75% 50%; /* Fresh Green */
     --accent-foreground: 0 0% 100%; /* White */
 
     --destructive: 0 80% 50%; /* Red */
     --destructive-foreground: 0 0% 100%; /* White */
 
-    --border: 210 15% 85%; /* Slightly more visible light gray border */
-    --input: 210 15% 85%;
-    --ring: 210 100% 60%; /* Primary Blue */
+    --border: 210 15% 90%; /* Light Gray */
+    --input: 210 15% 90%;
+    --ring: 210 95% 55%; /* Primary Blue */
 
     --radius: 0.5rem;
 
     --sidebar-background: 210 20% 98%; /* Very light blue-gray */
-    --sidebar-foreground: 220 15% 10%; /* Match new foreground */
-    --sidebar-primary: 210 100% 60%;
+    --sidebar-foreground: 210 30% 15%;
+    --sidebar-primary: 210 95% 55%;
     --sidebar-primary-foreground: 0 0% 100%;
     --sidebar-accent: 210 20% 90%;
-    --sidebar-accent-foreground: 220 15% 10%; /* Match new foreground */
-    --sidebar-border: 210 15% 85%;
-    --sidebar-ring: 210 100% 60%;
+    --sidebar-accent-foreground: 210 30% 15%;
+    --sidebar-border: 210 15% 90%;
+    --sidebar-ring: 210 95% 55%;
   }
 
   .dark {
-    --background: 220 15% 8%; /* Deeper dark blue-gray */
-    --foreground: 210 40% 95%; /* Very light blue-gray for crisp text */
+    --background: 220 20% 15%; /* Dark blue-gray */
+    --foreground: 210 30% 90%; /* Soft Light Gray */
 
-    --card: 220 15% 8%;
-    --card-foreground: 210 40% 95%;
+    --card: 220 20% 15%;
+    --card-foreground: 210 30% 90%;
 
-    --popover: 220 15% 8%;
-    --popover-foreground: 210 40% 95%;
+    --popover: 220 20% 15%;
+    --popover-foreground: 210 30% 90%;
 
-    --primary: 210 100% 75%; /* Even brighter and more vibrant blue for dark mode */
-    --primary-foreground: 220 15% 8%; /* Dark background */
+    --primary: 210 95% 70%; /* Lighter vibrant Blue for dark mode */
+    --primary-foreground: 220 20% 15%;
 
-    --secondary: 220 20% 25%; /* Slightly lighter dark blue-gray */
-    --secondary-foreground: 210 40% 95%; /* Match new foreground */
+    --secondary: 220 15% 20%; /* Darker Gray-Blue */
+    --secondary-foreground: 210 30% 90%;
 
-    --muted: 220 20% 25%;
-    --muted-foreground: 210 20% 70%; /* Medium light gray-blue for muted text */
+    --muted: 220 15% 20%;
+    --muted-foreground: 210 10% 60%; /* Darker muted gray */
 
-    --accent: 150 85% 65%; /* Even brighter and more vibrant fresh green for dark mode */
-    --accent-foreground: 220 15% 8%; /* Dark background */
+    --accent: 150 75% 60%; /* Lighter fresh Green for dark mode */
+    --accent-foreground: 220 20% 15%;
 
     --destructive: 0 70% 40%; /* Darker Red */
-    --destructive-foreground: 210 40% 98%; /* Off-white */
+    --destructive-foreground: 210 40% 98%;
 
-    --border: 220 15% 25%; /* Slightly more visible dark border */
-    --input: 220 15% 25%;
-    --ring: 210 100% 75%; /* Primary Blue */
+    --border: 220 15% 20%;
+    --input: 220 15% 20%;
+    --ring: 210 95% 70%;
 
-    --sidebar-background: 220 15% 15%; /* Darker blue-gray */
-    --sidebar-foreground: 210 40% 95%; /* Match new foreground */
-    --sidebar-primary: 210 100% 75%;
-    --sidebar-primary-foreground: 220 15% 8%;
+    --sidebar-background: 220 15% 15%;
+    --sidebar-foreground: 210 30% 90%;
+    --sidebar-primary: 210 95% 70%;
+    --sidebar-primary-foreground: 220 20% 15%;
     --sidebar-accent: 220 15% 25%;
-    --sidebar-accent-foreground: 210 40% 95%; /* Match new foreground */
-    --sidebar-border: 220 15% 25%;
-    --sidebar-ring: 210 100% 75%;
+    --sidebar-accent-foreground: 210 30% 90%;
+    --sidebar-border: 220 15% 20%;
+    --sidebar-ring: 210 95% 70%;
   }
 }
 
@@ -91,5 +91,10 @@
 
   body {
     @apply bg-background text-foreground;
+    background-image: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=2832&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'); /* Placeholder image: natural landscape */
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    font-family: 'Arial', sans-serif;
   }
 }

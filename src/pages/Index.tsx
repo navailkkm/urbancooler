@@ -1,15 +1,15 @@
 "use client";
 
 import MainTabs from "@/components/MainTabs";
-import { MadeWithDyad } from "@/components/made-with-dyad";
+import { AppFooter } from "@/components/AppFooter"; // Mengimport AppFooter baharu
 
 const Index = () => {
   return (
-    <div className="min-h-screen flex flex-col bg-background text-foreground">
+    <div className="min-h-screen flex flex-col text-foreground"> {/* Remove bg-background here as it's now on body */}
       <div className="flex-grow">
         <MainTabs />
       </div>
-      <MadeWithDyad />
+      <AppFooter /> {/* Menggunakan AppFooter baharu */}
     </div>
   );
 };

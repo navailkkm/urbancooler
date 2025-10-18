@@ -9,10 +9,10 @@ import MaklumBalas from "@/pages/MaklumBalas";
 const MainTabs = () => {
   return (
     <div className="container mx-auto p-4">
-      <h1 className="text-3xl font-bold text-center mb-6 text-primary">Dari Metana Ke Strok Haba</h1>
-      <p className="text-center text-lg text-muted-foreground mb-8">
-        Jejaki tahap metana, suhu, dan kelembapan dari alat pengesan persekitaran merentasi empat lokasi di Selangor. Memperkasa komuniti melalui data alam sekitar yang telus.
-      </p>
+      <header className="text-center py-8 bg-gradient-to-r from-primary to-blue-700/70 text-white rounded-lg shadow-md mb-10">
+        <h1 className="text-4xl font-semibold">Dari Metana Ke Strok Haba</h1>
+        <p className="mt-2 text-xl">Jejaki tahap metana, suhu, dan kelembapan dari alat pengesanan persekitaran di Selangor.</p>
+      </header>
       <Tabs defaultValue="utama" className="w-full">
         <TabsList className="grid w-full grid-cols-4">
           <TabsTrigger value="utama">Utama</TabsTrigger>
