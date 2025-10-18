@@ -59,9 +59,9 @@ const ThingspeakMonitor = ({ channelId, apiKey }: { channelId: string; apiKey: s
         if (data.feeds && data.feeds.length > 0) {
           const latestFeed = data.feeds[0];
           setLiveData({
-            methane: parseFloat(latestFeed.field1), // Anggap field1 adalah metana
-            temperature: parseFloat(latestFeed.field2), // Anggap field2 adalah suhu
-            humidity: parseFloat(latestFeed.field3), // Anggap field3 adalah kelembapan
+            methane: parseFloat(latestFeed.field3), // Membetulkan: field3 adalah metana
+            temperature: parseFloat(latestFeed.field1), // Membetulkan: field1 adalah suhu
+            humidity: parseFloat(latestFeed.field2), // Membetulkan: field2 adalah kelembapan
             timestamp: new Date(latestFeed.created_at).toLocaleString(),
           });
         } else {
