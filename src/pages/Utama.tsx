@@ -63,6 +63,16 @@ const Utama = () => {
           <p className="text-sm text-muted-foreground mt-4">
             Graf ini akan menunjukkan trend kes strok haba yang dilaporkan di Malaysia setiap tahun.
           </p>
+          <div className="mt-6 text-sm text-muted-foreground">
+            <p className="font-semibold">Sumber Data:</p>
+            <ul className="list-disc list-inside ml-4">
+              <li>Kementerian Kesihatan Malaysia (KKM)</li>
+              <li>Jabatan Perangkaan Malaysia</li>
+              <li>Agensi Pengurusan Bencana Negara (NADMA)</li>
+              <li>Astro Awani (untuk data 2024)</li>
+              <li>SPM (untuk data 2023)</li>
+            </ul>
+          </div>
         </CardContent>
       </Card>
     </div>
