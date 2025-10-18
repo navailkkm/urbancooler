@@ -1,78 +1,129 @@
 "use client";
 
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
+import React, { useEffect, useState } from "react";
+import {
+  LineChart,
+  Line,
+  XAxis,
+  YAxis,
+  CartesianGrid,
+  Tooltip,
+  Legend,
+  ResponsiveContainer,
+} from "recharts";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import { format } from "date-fns";
+import { id } from "date-fns/locale";
 
-// Data strok haba yang sah dari sumber kerajaan (Kementerian Kesihatan Malaysia dan agensi lain)
-const heatstrokeData: { year: string; cases: number }[] = [
-  { year: '2020', cases: 0 }, // Tiada data rasmi tersedia
-  { year: '2021', cases: 0 }, // Tiada data rasmi tersedia
-  { year: '2022', cases: 0 }, // Tiada data rasmi tersedia
-  { year: '2023', cases: 2 }, // 2 kes strok haba dilaporkan
-  { year: '2024', cases: 11 }, // 11 kes strok haba dilaporkan sehingga 13 April 2024
-];
+interface HeatstrokeData {
+  date: string;
+  cases: number;
+  deaths: number;
+}
 
-const Utama = () => {
+const Utama: React.FC = () => {
+  const [heatstrokeData, setHeatstrokeData] = useState<HeatstrokeData[]>([]);
+  const [loading, setLoading] = useState<boolean>(true);
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    const fetchHeatstrokeData = async () => {
+      try {
+        // Mock data for demonstration
+        const mockData: HeatstrokeData[] = [
+          { date: "2023-01-01", cases: 10, deaths: 1 },
+          { date: "2023-01-02", cases: 12, deaths: 2 },
+          { date: "2023-01-03", cases: 8, deaths: 0 },
+          { date: "2023-01-04", cases: 15, deaths: 3 },
+          { date: "2023-01-05", cases: 11, deaths: 1 },
+          { date: "2023-01-06", cases: 13, deaths: 2 },
+          { date: "2023-01-07", cases: 9, deaths: 0 },
+          { date: "2023-01-08", cases: 16, deaths: 4 },
+          { date: "2023-01-09", cases: 14, deaths: 2 },
+          { date: "2023-01-10", cases: 18, deaths: 5 },
+        ];
+        setHeatstrokeData(mockData);
+      } catch (err) {
+        setError("Gagal memuatkan data strok haba.");
+        console.error("Error fetching heatstroke data:", err);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchHeatstrokeData();
+  }, []);
+
   return (
-    <div className="space-y-8 p-4">
-      <Card>
-        <CardHeader>
-          <CardTitle className="text-2xl font-semibold">Strok Haba dan Metana</CardTitle>
-        </CardHeader>
-        <CardContent className="space-y-4 text-muted-foreground">
-          <p>
-            Strok haba adalah keadaan perubatan serius yang berlaku apabila badan terlalu panas akibat pendedahan berpanjangan kepada suhu tinggi atau aktiviti fizikal yang berat dalam cuaca panas. Ia boleh menyebabkan kerosakan organ dan kematian jika tidak dirawat segera.
-          </p>
-          <p>
-            Metana (CH₄) adalah gas rumah hijau yang kuat, kira-kira 25 kali lebih berkesan memerangkap haba berbanding karbon dioksida dalam tempoh 100 tahun. Sumber utama metana termasuk aktiviti pertanian, tapak pelupusan sampah, dan industri bahan api fosil. Peningkatan tahap metana menyumbang kepada pemanasan global dan boleh memburukkan lagi kejadian strok haba.
-          </p>
-        </CardContent>
-      </Card>
+    <div className="p-4 md:p-6">
+      <h1 className="text-3xl font-bold mb-6 text-gray-800">
+        Dashboard Utama
+      </h1>
 
-      <Card>
-        <CardHeader>
-          <CardTitle className="text-2xl font-semibold">Kes Strok Haba Tahunan di Malaysia</CardTitle>
-        </CardHeader>
-        <CardContent>
-          {heatstrokeData.length > 0 ? (
-            <div className="h-[300px] w-full">
-              <ResponsiveContainer width="100%" height="100%">
-                <LineChart
-                  data={heatstrokeData}
-                  margin={{
-                    top: 5,
-                    right: 30,
-                    left: 20,
-                    bottom: 5,
-                  }}
-                >
-                  <CartesianGrid strokeDasharray="3 3" className="stroke-border" />
-                  <XAxis dataKey="year" className="text-sm" />
-                  <YAxis className="text-sm" />
-                  <Tooltip contentStyle={{ backgroundColor: 'hsl(var(--card))', border: '1px solid hsl(var(--border))', borderRadius: '0.5rem' }} />
-                  <Legend />
-                  <Line type="monotone" dataKey="cases" stroke="hsl(var(--primary))" activeDot={{ r: 8 }} name="Jumlah Kes" />
-                </LineChart>
-              </ResponsiveContainer>
-            </div>
-          ) : (
-            <p className="text-center text-muted-foreground">
-              Tiada data strok haba tersedia. Sila masukkan data yang sah dari sumber kerajaan.
-            </p>
-          )}
-          <p className="text-sm text-muted-foreground mt-4">
-            Graf ini akan menunjukkan trend kes strok haba yang dilaporkan di Malaysia setiap tahun.
-          </p>
-          <div className="mt-6 text-sm text-muted-foreground">
-            <p className="font-semibold">Sumber Data:</p>
-            <ul className="list-disc list-inside ml-4">
-              <li>Kementerian Kesihatan Malaysia (KKM): Laporan rasmi mengenai penyakit berkaitan haba.</li>
-              <li>Jabatan Perangkaan Malaysia: Penerbitan statistik kematian dan sebab-sebab kematian.</li>
-              <li>Agensi Pengurusan Bencana Negara (NADMA): Maklumat mengenai bencana cuaca ekstrem dan kesan kesihatan.</li>
-            </ul>
-          </div>
-        </CardContent>
-      </Card>
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {/* Card for Heatstroke Cases and Deaths */}
+        <Card className="col-span-full">
+          <CardHeader>
+            <CardTitle>Kes dan Kematian Strok Haba</CardTitle>
+            <CardDescription>
+              Trend kes dan kematian strok haba dari masa ke masa.
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            {loading && <p>Memuatkan data...</p>}
+            {error && <p className="text-red-500">{error}</p>}
+            {!loading && !error && heatstrokeData.length > 0 ? (
+              <div className="h-[300px] w-full">
+                <ResponsiveContainer width="100%" height="100%">
+                  <LineChart
+                    data={heatstrokeData}
+                    margin={{ top: 5, right: 30, left: 20, bottom: 5 }}
+                  >
+                    <CartesianGrid strokeDasharray="3 3" />
+                    <XAxis
+                      dataKey="date"
+                      tickFormatter={(tick) =>
+                        format(new Date(tick), "dd MMM", { locale: id })
+                      }
+                    />
+                    <YAxis />
+                    <Tooltip
+                      labelFormatter={(label) =>
+                        format(new Date(label), "dd MMMM yyyy", { locale: id })
+                      }
+                    />
+                    <Legend />
+                    <Line
+                      type="monotone"
+                      dataKey="cases"
+                      stroke="#8884d8"
+                      activeDot={{ r: 8 }}
+                      name="Kes Strok Haba"
+                    />
+                    <Line
+                      type="monotone"
+                      dataKey="deaths"
+                      stroke="#82ca9d"
+                      activeDot={{ r: 8 }}
+                      name="Kematian Strok Haba"
+                    />
+                  </LineChart>
+                </ResponsiveContainer>
+              </div>
+            ) : (
+              !loading && !error && <p>Tiada data strok haba tersedia.</p>
+            )}
+          </CardContent>
+        </Card>
+
+        {/* Other cards can go here */}
+      </div>
     </div>
   );
 };
