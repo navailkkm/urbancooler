@@ -18,19 +18,19 @@ const historicalData: { [key: string]: SensorData } = {
     methane: 250,
     temperature: 30.1,
     humidity: 78.5,
-    timestamp: "2023-10-26 14:30:00",
+    timestamp: new Date().toLocaleString(), // Dikemaskini pada hari ini
   },
   "Tapak Pelupusan Batucaves": {
     methane: 480,
     temperature: 32.5,
     humidity: 85.2,
-    timestamp: "2023-10-26 14:35:00",
+    timestamp: new Date().toLocaleString(), // Dikemaskini pada hari ini
   },
   "Landfill Park Puchong": {
     methane: 310,
     temperature: 29.8,
     humidity: 75.1,
-    timestamp: "2023-10-26 14:40:00",
+    timestamp: new Date().toLocaleString(), // Dikemaskini pada hari ini
   },
 };
 
