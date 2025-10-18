@@ -4,83 +4,85 @@
 
 @layer base {
   :root {
-    --background: 240 10% 98%; /* Very light gray with a hint of blue */
-    --foreground: 240 10% 3%; /* Deep charcoal for strong text */
+    --background: 210 20% 98%; /* Very light blue-gray for a subtle colored base */
+    --foreground: 220 10% 15%; /* Deep Charcoal for strong text contrast */
 
-    --card: 0 0% 100%; /* White cards */
-    --card-foreground: 240 10% 3%;
+    --card: 0 0% 100%; /* Cards remain white to pop against the background */
+    --card-foreground: 220 10% 15%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 240 10% 3%;
+    --popover-foreground: 220 10% 15%;
 
-    --primary: 180 70% 40%; /* Vibrant Teal */
+    --primary: 210 95% 55%; /* Vibrant Blue */
     --primary-foreground: 0 0% 100%; /* White */
 
-    --secondary: 240 10% 90%; /* Light gray-blue for secondary elements */
-    --secondary-foreground: 240 10% 3%;
+    --secondary: 210 40% 90%; /* A more noticeable light blue for secondary elements/tabs */
+    --secondary-foreground: 220 10% 15%;
 
-    --muted: 240 10% 95%; /* Even lighter gray-blue */
-    --muted-foreground: 240 5% 45%; /* Muted gray for secondary text */
+    --muted: 210 30% 92%; /* Slightly darker muted blue-gray for subtle elements */
+    --muted-foreground: 210 5% 35%; /* Darker muted gray for secondary text */
 
-    --accent: 90 70% 50%; /* Lime Green */
+    --accent: 150 75% 50%; /* Fresh Green */
     --accent-foreground: 0 0% 100%; /* White */
 
-    --destructive: 10 80% 60%; /* Coral Red */
+    --destructive: 0 80% 50%; /* Red */
     --destructive-foreground: 0 0% 100%; /* White */
 
-    --border: 240 10% 85%; /* Light gray border */
-    --input: 240 10% 90%;
-    --ring: 180 70% 40%; /* Primary Teal */
+    --border: 210 15% 85%; /* Slightly darker border for definition */
+    --input: 210 15% 90%;
+    --ring: 210 95% 55%; /* Primary Blue */
 
-    --radius: 0.75rem; /* More rounded corners */
+    --radius: 0.5rem;
 
-    --sidebar-background: 240 10% 98%;
-    --sidebar-foreground: 240 10% 3%;
-    --sidebar-primary: 180 70% 40%;
+    --sidebar-background: 210 20% 98%; /* Matches main background for consistency */
+    --sidebar-foreground: 220 10% 15%;
+    --sidebar-primary: 210 95% 55%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 10% 90%;
-    --sidebar-accent-foreground: 240 10% 3%;
-    --sidebar-border: 240 10% 85%;
-    --sidebar-ring: 180 70% 40%;
+    --sidebar-accent: 210 20% 90%;
+    --sidebar-accent-foreground: 220 10% 15%;
+    --sidebar-border: 210 15% 85%;
+    --sidebar-ring: 210 95% 55%;
   }
 
   .dark {
-    --background: 260 60% 15%; /* Deep Purple background */
-    --foreground: 240 10% 95%; /* Soft white for text */
+    --background: 220 15% 15%; /* Darker blue-gray for a rich dark mode base */
+    --foreground: 210 30% 90%; /* Soft Light Gray for text */
 
-    --card: 260 60% 18%; /* Slightly lighter deep purple for cards */
-    --card-foreground: 240 10% 95%;
+    --card: 220 15% 18%; /* Slightly lighter than background for card contrast */
+    --card-foreground: 210 30% 90%;
 
-    --popover: 260 60% 15%;
-    --popover-foreground: 240 10% 95%;
+    --popover: 220 15% 15%;
+    --popover-foreground: 210 30% 90%;
 
-    --primary: 180 70% 60%; /* Lighter Vibrant Teal */
-    --primary-foreground: 240 10% 10%; /* Dark gray */
+    --primary: 210 95% 70%; /* Lighter Vibrant Blue */
+    --primary-foreground: 220 10% 10%; /* Dark Gray */
 
-    --secondary: 260 60% 25%; /* Muted purple for secondary elements */
-    --secondary-foreground: 240 10% 95%;
+    --secondary: 220 25% 25%; /* More distinct dark blue-gray for secondary elements/tabs */
+    --secondary-foreground: 210 30% 90%;
 
-    --muted: 260 60% 22%;
-    --muted-foreground: 240 5% 70%; /* Lighter muted gray */
+    --muted: 220 20% 22%;
+    --muted-foreground: 210 10% 60%; /* Darker muted gray for dark mode */
 
-    --accent: 90 70% 60%; /* Lighter Lime Green */
-    --accent-foreground: 240 10% 10%;
+    --accent: 150 75% 60%; /* Lighter Fresh Green */
+    --accent-foreground: 220 10% 10%;
 
-    --destructive: 10 80% 70%; /* Lighter Coral Red */
-    --destructive-foreground: 240 10% 98%;
+    --destructive: 0 70% 40%; /* Darker Red */
+    --destructive-foreground: 210 40% 98%;
 
-    --border: 260 60% 25%;
-    --input: 260 60% 20%;
-    --ring: 180 70% 60%; /* Primary Teal */
+    --border: 220 15% 25%;
+    --input: 220 15% 20%;
+    --ring: 210 95% 70%; /* Primary Blue */
 
-    --sidebar-background: 260 60% 15%;
-    --sidebar-foreground: 240 10% 95%;
-    --sidebar-primary: 180 70% 60%;
-    --sidebar-primary-foreground: 240 10% 10%;
-    --sidebar-accent: 260 60% 25%;
-    --sidebar-accent-foreground: 240 10% 95%;
-    --sidebar-border: 260 60% 25%;
-    --sidebar-ring: 180 70% 60%;
+    --radius: 0.5rem;
+
+    --sidebar-background: 220 15% 15%; /* Matches main background for consistency */
+    --sidebar-foreground: 210 30% 90%;
+    --sidebar-primary: 210 95% 70%;
+    --sidebar-primary-foreground: 220 10% 10%;
+    --sidebar-accent: 220 15% 25%;
+    --sidebar-accent-foreground: 210 30% 90%;
+    --sidebar-border: 220 15% 25%;
+    --sidebar-ring: 210 95% 70%;
   }
 }
 
