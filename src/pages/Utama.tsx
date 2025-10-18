@@ -66,11 +66,9 @@ const Utama = () => {
           <div className="mt-6 text-sm text-muted-foreground">
             <p className="font-semibold">Sumber Data:</p>
             <ul className="list-disc list-inside ml-4">
-              <li>Kementerian Kesihatan Malaysia (KKM)</li>
-              <li>Jabatan Perangkaan Malaysia</li>
-              <li>Agensi Pengurusan Bencana Negara (NADMA)</li>
-              <li>Astro Awani (untuk data 2024)</li>
-              <li>SPM (untuk data 2023)</li>
+              <li>Kementerian Kesihatan Malaysia (KKM): Laporan rasmi mengenai penyakit berkaitan haba.</li>
+              <li>Jabatan Perangkaan Malaysia: Penerbitan statistik kematian dan sebab-sebab kematian.</li>
+              <li>Agensi Pengurusan Bencana Negara (NADMA): Maklumat mengenai bencana cuaca ekstrem dan kesan kesihatan.</li>
             </ul>
           </div>
         </CardContent>
