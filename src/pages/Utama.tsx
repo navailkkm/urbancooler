@@ -3,14 +3,9 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
 
-const heatstrokeData = [
-  { year: '2019', cases: 50 },
-  { year: '2020', cases: 65 },
-  { year: '2021', cases: 80 },
-  { year: '2022', cases: 110 },
-  { year: '2023', cases: 150 },
-  { year: '2024', cases: 180 }, // Data contoh
-];
+// Sila gantikan ini dengan data strok haba yang sah dari sumber kerajaan.
+// Contoh format data: [{ year: '2019', cases: 50 }, { year: '2020', cases: 65 }, ...]
+const heatstrokeData: { year: string; cases: number }[] = []; // Data kosong sebagai permulaan
 
 const Utama = () => {
   return (
@@ -34,28 +29,34 @@ const Utama = () => {
           <CardTitle className="text-2xl font-semibold">Kes Strok Haba Tahunan di Malaysia</CardTitle>
         </CardHeader>
         <CardContent>
-          <div className="h-[300px] w-full">
-            <ResponsiveContainer width="100%" height="100%">
-              <LineChart
-                data={heatstrokeData}
-                margin={{
-                  top: 5,
-                  right: 30,
-                  left: 20,
-                  bottom: 5,
-                }}
-              >
-                <CartesianGrid strokeDasharray="3 3" className="stroke-border" />
-                <XAxis dataKey="year" className="text-sm" />
-                <YAxis className="text-sm" />
-                <Tooltip contentStyle={{ backgroundColor: 'hsl(var(--card))', border: '1px solid hsl(var(--border))', borderRadius: '0.5rem' }} />
-                <Legend />
-                <Line type="monotone" dataKey="cases" stroke="hsl(var(--primary))" activeDot={{ r: 8 }} name="Jumlah Kes" />
-              </LineChart>
-            </ResponsiveContainer>
-          </div>
+          {heatstrokeData.length > 0 ? (
+            <div className="h-[300px] w-full">
+              <ResponsiveContainer width="100%" height="100%">
+                <LineChart
+                  data={heatstrokeData}
+                  margin={{
+                    top: 5,
+                    right: 30,
+                    left: 20,
+                    bottom: 5,
+                  }}
+                >
+                  <CartesianGrid strokeDasharray="3 3" className="stroke-border" />
+                  <XAxis dataKey="year" className="text-sm" />
+                  <YAxis className="text-sm" />
+                  <Tooltip contentStyle={{ backgroundColor: 'hsl(var(--card))', border: '1px solid hsl(var(--border))', borderRadius: '0.5rem' }} />
+                  <Legend />
+                  <Line type="monotone" dataKey="cases" stroke="hsl(var(--primary))" activeDot={{ r: 8 }} name="Jumlah Kes" />
+                </LineChart>
+              </ResponsiveContainer>
+            </div>
+          ) : (
+            <p className="text-center text-muted-foreground">
+              Tiada data strok haba tersedia. Sila masukkan data yang sah dari sumber kerajaan.
+            </p>
+          )}
           <p className="text-sm text-muted-foreground mt-4">
-            Graf ini menunjukkan trend kes strok haba yang dilaporkan di Malaysia setiap tahun (data contoh).
+            Graf ini akan menunjukkan trend kes strok haba yang dilaporkan di Malaysia setiap tahun.
           </p>
         </CardContent>
       </Card>
